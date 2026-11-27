@@ -120,8 +120,9 @@ Verificati l'11 novembre 2026 cercando nella storia git dei repository i commit 
 
 ## Progetti personali
 
-- Vinoozy: https://github.com/brunobottazzini/Vinoozy · descrizione dal README; "sviluppata seguendo AI-DLC"
+- Vinoozy: Google Play: https://play.google.com/store/apps/details?id=com.vinoozy.app · descrizione dal README; "sviluppata seguendo AI-DLC"
   perché il repository contiene la cartella `aidlc/` con gli intenti del progetto.
+  Il link al codice sorgente non è pubblicato: il repository diventerà probabilmente privato (app a fini commerciali).
 - Trasloco: https://github.com/brunobottazzini/Trasloco ·
   Google Play: https://play.google.com/store/apps/details?id=com.bottazzini.trasloco
 - Tiramisù: https://github.com/brunobottazzini/Tiramisu · un gioco, per indicazione del proprietario.
