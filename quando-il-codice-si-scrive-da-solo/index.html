@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quando il codice si scrive da solo | Bruno Bottazzini</title>
+  <meta name="description" content="Quando il codice si scrive da solo, il libro di Bruno Bottazzini per guidare un team che sviluppa software con l’IA, dalle regole condivise alla fabbrica AI.">
+  <meta name="theme-color" content="#0a0f0c">
+  <meta name="color-scheme" content="dark">
+  <link rel="canonical" href="https://brunobottazzini.github.io/quando-il-codice-si-scrive-da-solo/">
+  <meta property="og:type" content="book">
+  <meta property="og:title" content="Quando il codice si scrive da solo | Bruno Bottazzini">
+  <meta property="og:description" content="Quando il codice si scrive da solo, il libro di Bruno Bottazzini per guidare un team che sviluppa software con l’IA, dalle regole condivise alla fabbrica AI.">
+  <meta property="og:url" content="https://brunobottazzini.github.io/quando-il-codice-si-scrive-da-solo/">
+  <meta property="og:image" content="https://brunobottazzini.github.io/assets/projects/libro-copertina.jpg">
+  <meta property="og:image:width" content="400">
+  <meta property="og:image:height" content="640">
+  <meta property="og:image:alt" content="Copertina di Quando il codice si scrive da solo">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="Bruno Bottazzini">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/style.css?v=6">
+  <style>
+    .book-header .brand-name { display: inline }
+    .book-hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 300px);
+      align-items: start;
+      gap: clamp(28px, 5vw, 72px);
+      padding-block: clamp(16px, 3vw, 36px);
+    }
+    .book-hero h1 {
+      font-size: clamp(38px, 5.9vw, 84px);
+      margin-bottom: 0;
+    }
+    .book-hero p { max-width: 62ch }
+    .book-hero .hero-actions { margin-top: 8px }
+    .book-hero img { width: 100%; height: auto; border: 1px solid var(--line-strong) }
+    .book-cover-art { width: min(100%, 300px); box-shadow: 0 18px 40px rgba(0, 0, 0, .45) }
+    .book-demo { border-bottom: 1px solid var(--line) }
+    .book-demo .section-head { margin-bottom: 24px }
+    @media (max-width: 760px) {
+      .book-hero { grid-template-columns: minmax(0, 1fr) }
+      .book-cover-art { width: min(65%, 240px) }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Book",
+    "name": "Quando il codice si scrive da solo",
+    "alternativeHeadline": "Come guidare un team che sviluppa software con l’IA",
+    "author": {
+      "@type": "Person",
+      "name": "Bruno Bottazzini",
+      "url": "https://brunobottazzini.github.io/"
+    },
+    "inLanguage": "it",
+    "url": "https://brunobottazzini.github.io/quando-il-codice-si-scrive-da-solo/",
+    "image": "https://brunobottazzini.github.io/assets/projects/libro-copertina.jpg"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Vai al contenuto</a>
+  <header class="site-header book-header">
+    <div class="wrap header-inner">
+      <a href="../" class="brand" aria-label="Bruno Bottazzini · Home"><span class="brand-mark" aria-hidden="true">bb</span><span class="brand-name">Bruno Bottazzini</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="book-title">
+      <div class="wrap book-hero">
+        <div class="book-body">
+          <p class="eyebrow">Libro di Bruno Bottazzini</p>
+          <h1 id="book-title">Quando il codice si scrive da solo</h1>
+          <p class="lead"><strong>Come guidare un team che sviluppa software con l’IA</strong></p>
+          <p>Un agente può consegnare una modifica con tutti i test verdi e risolvere comunque il problema sbagliato. Che cosa deve decidere un team prima di affidargli il lavoro? E come si verifica che il risultato sia quello voluto?</p>
+          <p>Il libro segue in cinque tappe un team che costruisce un servizio di consegna ai punti di ritiro. Parte dall’uso individuale dei chatbot, passa per le regole condivise, le specifiche e i test, e arriva al ciclo AI-DLC e alla fabbrica AI. Lungo il percorso mostra quali decisioni servono per delegare un lavoro e chi si assume la responsabilità del rilascio.</p>
+          <p>È scritto per chi sviluppa software, guida un team o definisce gli standard per più team. Ogni capitolo propone tre esercizi da provare con i colleghi.</p>
+          <div class="hero-actions">
+            <a class="button" href="https://www.amazon.it/dp/B0HCLD7CM2">Kindle su Amazon.it <span class="i-arrow" aria-hidden="true"></span></a>
+            <a class="button ghost" href="https://www.amazon.it/dp/B0HTKKV33Y">Cartaceo su Amazon.it <span class="i-arrow" aria-hidden="true"></span></a>
+          </div>
+        </div>
+        <div class="book-cover-art">
+          <img src="../assets/projects/libro-copertina.jpg" width="400" height="640" alt="Copertina di Quando il codice si scrive da solo">
+        </div>
+      </div>
+    </section>
+
+    <section class="section book-demo" aria-labelledby="demo-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 id="demo-title" lang="en">Human <em>in the loop</em></h2>
+          <p class="lead">Nella demo l’AI propone modifiche. Hai pochi secondi per decidere quali approvare e quali fermare prima che arrivino in produzione.</p>
+        </div>
+        <a class="text-link" href="../en/#play" hreflang="en">Prova la demo in inglese <span class="i-arrow" aria-hidden="true"></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© 2026 Bruno Bottazzini</p>
+      <a class="text-link" href="../#book">Torna ai progetti <span class="i-arrow" aria-hidden="true"></span></a>
+    </div>
+  </footer>
+</body>
+</html>
