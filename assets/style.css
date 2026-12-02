@@ -366,6 +366,15 @@ html:not(.js) .skill{cursor:default}
 .project-tagline{margin:8px 0 14px;font-size:17px;font-weight:700;letter-spacing:-.02em;color:var(--fg)!important}
 .project-links{display:flex;flex-wrap:wrap;gap:12px 26px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
 .projects-more{display:flex;justify-content:flex-end;margin-top:26px}
+.book{display:grid;grid-template-columns:minmax(150px,230px) minmax(0,1fr);gap:clamp(22px,3.4vw,48px);align-items:start;margin-top:16px}
+.book-cover{display:block;border:1px solid var(--line-strong);box-shadow:0 18px 40px rgba(0,0,0,.45);transition:transform .35s var(--ease),border-color .3s}
+.book-cover:hover{transform:translateY(-3px);border-color:var(--ai)}
+.book-cover img{width:100%;height:auto}
+.book-body{display:flex;flex-direction:column;gap:14px;min-width:0}
+.book h3{font-size:clamp(28px,2.8vw,36px);letter-spacing:-.05em;line-height:1.1}
+.book .project-tagline{margin:-6px 0 0}
+.book .tags{margin-top:4px;padding-top:0}
+.book .project-links{margin-top:6px}
 .oss{margin-top:clamp(40px,5vw,64px)}
 .oss-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 24px;padding-bottom:16px}
 .oss-head h3{font-size:clamp(21px,2.1vw,27px);letter-spacing:-.035em;line-height:1.2}
@@ -528,6 +537,8 @@ html:not(.js) .play{display:none}
 @media(max-width:720px){
   .card-wide,.card-narrow{grid-column:1 / -1}
   .projects-grid,.duo{grid-template-columns:minmax(0,1fr)}
+  .book{grid-template-columns:minmax(0,1fr)}
+  .book-cover{width:min(200px,60%)}
   .oss-row{grid-template-columns:minmax(0,1fr);gap:8px}
   .oss-links{grid-column:1}
   .tl-axis span:nth-child(2){display:none}

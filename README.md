@@ -32,7 +32,7 @@ Il file `.nojekyll` segnala che i file devono essere serviti come sito statico. 
 - `assets/style.css`: design system (token colore e font in cima al file), layout e responsive.
 - `assets/script.js`: tutte le parti interattive, commentate blocco per blocco.
 - `assets/fonts/`: Manrope, JetBrains Mono e Instrument Serif Italic in formato woff2, con licenza in `OFL.txt`.
-- `assets/projects/`: icone originali dei progetti personali Vinoozy, Trasloco e Tiramisù.
+- `assets/projects/`: icone originali dei progetti personali Vinoozy, Trasloco e Tiramisù, e la copertina del libro (`libro-copertina.jpg`).
 - `assets/social-preview.jpg`: anteprima 1200 × 630 per LinkedIn e altri social.
 - `404.html`, `robots.txt`, `sitemap.xml`, metadati Open Graph, hreflang e JSON-LD: indicizzazione e condivisione.
 
