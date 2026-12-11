@@ -595,3 +595,16 @@ html:not(.js) .play{display:none}
   .contact{background:#fff;color:#000}
   .card,.career,.principle,.oss-row{break-inside:avoid}
 }
+
+.book-feature { border-block: 1px solid var(--line); padding-block: clamp(44px, 7vw, 88px); scroll-margin-top: 5rem; }
+.book-layout { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(24px, 6vw, 80px); align-items: center; }
+.book-art { display: block; width: 100%; max-width: 430px; height: auto; }
+.book-copy { display: grid; gap: 16px; }
+.book-copy h2 { font-size: clamp(28px, 3.2vw, 48px); line-height: 1.12; letter-spacing: -.035em; }
+.book-copy > p:not(.book-name) { color: var(--fg-soft); max-width: 62ch; line-height: 1.65; }
+.book-name { font: italic 1.65rem/1.1 var(--serif, Georgia, serif); color: var(--fg); }
+@media (max-width: 760px) {
+  .book-layout { grid-template-columns: 1fr; }
+  .book-art { width: min(100%, 290px); }
+  .book-copy .hero-actions { align-items: start; }
+}
