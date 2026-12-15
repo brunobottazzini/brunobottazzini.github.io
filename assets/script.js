@@ -20,6 +20,10 @@
     if (text != null) node.textContent = text;
     return node;
   };
+
+  // Footer copyright year: the HTML carries the year of the last build, the script keeps it current.
+  $$('[data-current-year]').forEach(node => { node.textContent = String(new Date().getFullYear()); });
+
   const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
     .replace(/[^a-z0-9\-+ ]/g, ' ').replace(/\s+/g, ' ').trim();
   const go = hash => {
