@@ -24,6 +24,40 @@
   // Footer copyright year: the HTML carries the year of the last build, the script keeps it current.
   $$('[data-current-year]').forEach(node => { node.textContent = String(new Date().getFullYear()); });
 
+  // "Stack over time" chart: the HTML is drawn on a fixed scale (first axis label to the year of the
+  // last build, a tick every 4 years). Here the scale grows with the calendar, and the bars marked
+  // "on" (in use today) are stretched to the current date.
+  $$('.term-chart').forEach(chart => {
+    const axis = $('.tl-axis', chart);
+    const tickPct = parseFloat(chart.style.getPropertyValue('--tick'));
+    const first = axis && parseInt(axis.firstElementChild?.textContent, 10);
+    if (!axis || !tickPct || !first) return;
+    const STEP = 4;
+    const oldSpan = STEP * 100 / tickPct;
+    const d = new Date();
+    const yearStart = new Date(d.getFullYear(), 0, 1);
+    const now = d.getFullYear() + (d - yearStart) / (new Date(d.getFullYear() + 1, 0, 1) - yearStart);
+    const end = Math.max(first + Math.round(oldSpan), Math.ceil(now));
+    const span = end - first;
+    if (span <= Math.round(oldSpan)) return;
+    const pct = v => `${(v * 100 / span).toFixed(2)}%`;
+    chart.style.setProperty('--tick', pct(STEP));
+    $$('.tl-bar', chart).forEach(bar => {
+      const from = parseFloat(bar.style.getPropertyValue('--s')) * oldSpan / 100;
+      const len = bar.classList.contains('on')
+        ? now - first - from
+        : parseFloat(bar.style.getPropertyValue('--w')) * oldSpan / 100;
+      bar.style.setProperty('--s', pct(from));
+      bar.style.setProperty('--w', pct(len));
+    });
+    axis.replaceChildren();
+    for (let y = first; y < end; y += STEP) {
+      const label = el('span', null, String(y));
+      label.style.setProperty('--x', pct(y - first));
+      axis.append(label);
+    }
+  });
+
   const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
     .replace(/[^a-z0-9\-+ ]/g, ' ').replace(/\s+/g, ' ').trim();
   const go = hash => {
