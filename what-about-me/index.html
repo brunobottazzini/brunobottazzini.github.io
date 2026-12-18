@@ -88,6 +88,12 @@ video:focus-visible{outline:3px solid #197698;outline-offset:5px}
 @media(max-width:620px){nav{gap:14px}header{flex-wrap:wrap;gap:8px}.stores{gap:6px 16px}.trailer video{border-radius:3px}}
 @media(max-width:397px){header{font-size:12px}.author{font-size:16px}nav{gap:10px}}
 @media(max-width:360px){.art{top:120px}.author{flex-basis:100%}nav{gap:20px}}
+.test-day{display:flex;align-items:center;gap:22px;border-radius:6px;background:#f2e7d2;padding:16px 27px 16px 20px;margin-bottom:32px}
+.test-day img{width:93px;height:auto}.test-day .kicker{margin-bottom:5px;font-size:11px}
+.test-day h2{font-size:clamp(23px,2.4vw,31px);text-wrap:balance}
+.test-day a{margin-left:auto;white-space:nowrap;display:block;font-weight:bold;font-size:15px;text-decoration:none;padding:14px 20px;border-radius:4px;background:var(--red);color:white}
+.test-day a:hover{background:#782913}
+@media(max-width:750px){.test-day{display:grid;grid-template-columns:1fr 23%;gap:16px 8px;padding:20px;margin-bottom:25px}.test-day a{margin:0;justify-self:start;padding:11px 15px;font-size:14px}.test-day img{width:100%;grid-row:1/3;grid-column:2}.test-day .kicker{font-size:10px}}
 </style>
 </head>
 <body>
@@ -103,6 +109,12 @@ video:focus-visible{outline:3px solid #197698;outline-offset:5px}
 <p class="small stores"><a href="https://www.amazon.com/dp/B0HV248S2G">Paperback on Amazon.com ↗</a><a href="https://www.amazon.it/dp/B0HV1YT7PM" aria-label="English Kindle edition on Amazon.it">Kindle on Amazon.it ↗</a></p>
 </div>
 <div class="art"><img src="../assets/books/what-about-me-cover.jpg" width="400" height="640" alt="What About Me? Where Am I Headed with Artificial Intelligence by Bruno Bottazzini. A hand raised among five robotic grippers."></div>
+</section>
+<section class="test-day" aria-labelledby="test-title">
+<img src="./quiz/clock.svg#still" alt="" width="480" height="450">
+<div><p class="kicker">5 questions &nbsp; / &nbsp; 1 minute</p>
+<h2 id="test-title">Which parts of your job could AI do?</h2></div>
+<a href="./quiz/">Take the quiz →</a>
 </section>
 <section class="extract trailer" id="trailer" aria-labelledby="trailer-title">
 <div>

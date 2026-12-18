@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A IA vai tirar seu emprego? | E eu? · Bruno Bottazzini</title>
+  <meta name="description" content="Pense no seu último dia de trabalho. O que a inteligência artificial poderia fazer e em que momentos você ainda faria falta?">
+  <meta name="theme-color" content="#fcf9f1">
+  <link rel="canonical" href="https://brunobottazzini.github.io/what-about-me/quiz/pt-br/">
+  <link rel="alternate" hreflang="en" href="https://brunobottazzini.github.io/what-about-me/quiz/">
+  <link rel="alternate" hreflang="it" href="https://brunobottazzini.github.io/what-about-me/quiz/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://brunobottazzini.github.io/what-about-me/quiz/pt-br/">
+  <link rel="alternate" hreflang="x-default" href="https://brunobottazzini.github.io/what-about-me/quiz/">
+  <meta property="og:url" content="https://brunobottazzini.github.io/what-about-me/quiz/pt-br/">
+  <meta property="og:title" content="A IA vai tirar seu emprego?">
+  <meta property="og:description" content="5 perguntas · 1 minuto. Pense no seu último dia de trabalho. O que a inteligência artificial poderia fazer e em que momentos você ainda faria falta?">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://brunobottazzini.github.io/assets/books/e-eu-capa.jpg">
+  <meta property="og:image:alt" content="E eu? · Bruno Bottazzini">
+  <link rel="icon" href="../../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../copy.js"></script>
+  <script defer src="../quiz.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="https://www.amazon.com.br/dp/B0HV21XQR2">E eu<i>?</i></a>
+    <nav aria-label="Idioma">
+      <a lang="en" hreflang="en" href="../">English</a>
+      <a lang="it" hreflang="it" href="../it/">Italiano</a>
+      <a lang="pt-BR" hreflang="pt-BR" href="../pt-br/" aria-current="page">Português</a>
+    </nav>
+  </header>
+  <main>
+    <div id="screen">
+      <section id="intro">
+        <p class="kicker">5 perguntas · 1 minuto</p>
+        <h1 tabindex="-1">A IA vai tirar<br><em>seu emprego?</em></h1>
+        <p class="lead">Pense no seu último dia de trabalho. O que a inteligência artificial poderia fazer e em que momentos você ainda faria falta?</p>
+        <button id="start" class="primary" type="button" hidden>Começar o quiz <span aria-hidden="true">→</span></button>
+        <noscript>Ative o JavaScript para fazer o quiz.</noscript>
+        <p class="hint">Sem cadastro. Suas respostas ficam aqui.</p>
+      </section>
+      <section id="play" hidden>
+        <p class="kicker" id="counter"></p>
+        <div class="track" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b></div>
+        <h1 id="question" tabindex="-1" aria-describedby="counter"></h1>
+        <div id="choices"></div>
+        <button type="button" class="subtle back">← Voltar</button>
+      </section>
+      <div id="art" aria-hidden="true">
+        <img src="../clock.svg" width="480" height="450" alt="">
+        <svg viewBox="0 0 480 450" fill="#281e17">
+          <g id="hours"><path d="M240 171l-7 17 4 52h6l4-52Z"/></g>
+          <g id="minutes"><path d="M240 152l-5 14 3 88h4l3-88Z" fill="#bd3818"/></g>
+          <circle cx="240" cy="233" r="10"/><circle cx="240" cy="233" r="4" fill="#efa647"/>
+        </svg>
+      </div>
+    </div>
+    <section id="outcome" hidden>
+      <div>
+        <p class="kicker">Seu dia de trabalho</p>
+        <h1 tabindex="-1" id="headline"></h1>
+        <p id="reason"></p>
+        <h2>Uma experiência simples</h2><p id="tip"></p>
+        <h2>E aquelas seis horas?</h2><p id="reflection"></p>
+        <div class="actions">
+          <button type="button" class="primary" id="share">Compartilhar o quiz <span aria-hidden="true">↗</span></button>
+          <button type="button" class="subtle" id="copy">Copiar link</button>
+          <button type="button" class="subtle" id="retry">Refazer o quiz</button>
+        </div>
+        <p class="hint" id="notice" role="status">Você compartilha só o link do quiz. Suas respostas ficam com você.</p>
+        <input aria-label="URL" readonly id="manual" hidden>
+        <details><summary>Como funciona</summary><p>Cada uma das quatro primeiras respostas indica um tipo de tarefa. Vale o mais frequente. Em caso de empate, a tarefa que você acha mais difícil delegar serve de desempate quando possível. A última resposta personaliza a reflexão sobre o tempo. O quiz trata das tarefas que você escolheu. Ele não prevê se você vai perder o emprego.</p></details>
+      </div>
+      <aside>
+        <a href="https://www.amazon.com.br/dp/B0HV21XQR2" aria-label="E eu?"><img width="400" height="640" alt="E eu?" src="../../../assets/books/e-eu-capa.jpg"></a>
+        <h2>E eu?</h2>
+        <p class="hint">Um livro ilustrado de Bruno Bottazzini</p>
+        <p>Minha equipe tinha previsto um ano de trabalho. Com a IA, terminamos em dois meses. O que acontece com as pessoas quando o trabalho acaba tão cedo? Foi daí que nasceu este livro.</p>
+        <a class="read" href="https://ler.amazon.com.br/sample/B0HV21XQR2?f=1&amp;l=pt_BR">Leia uma amostra grátis →</a>
+        <a href="https://www.amazon.com.br/dp/B0HV21XQR2">Ver na Amazon Brasil ↗</a>
+      </aside>
+    </section>
+  </main>
+  <footer>
+    <a href="https://www.amazon.com.br/dp/B0HV21XQR2">O livro · E eu?</a>
+    <span>© 2026 Bruno Bottazzini</span>
+  </footer>
+</body>
+</html>
