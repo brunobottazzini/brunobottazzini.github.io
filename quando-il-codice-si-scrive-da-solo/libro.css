@@ -114,4 +114,4 @@
 }
 
 .headline h1 em,.chapter h2 em { margin-left:.06em }
-@media (max-width:540px) { #sfida em { display:block; margin:0 } }
+@media (max-width:540px) { #sfida em, #challenge em { display:block; margin:0 } }

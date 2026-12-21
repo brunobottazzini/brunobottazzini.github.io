@@ -113,6 +113,7 @@
     skills: { href: '#skills', it: 'Competenze', en: 'Skills', pt: 'Competências' },
     learning: { href: '#learning', it: 'Studio continuo', en: 'Learning', pt: 'Estudo contínuo' },
     projects: { href: '#projects', it: 'Progetti', en: 'Projects', pt: 'Projetos' },
+    book: { href: '#book', it: 'Libro · Quando il codice si scrive da solo', en: 'Book · Who Decides What the Code Should Do?', pt: 'Livro · Quando o código se escreve sozinho' },
     opensource: { href: '#opensource', it: 'Open source', en: 'Open source', pt: 'Open source' },
     contact: { href: '#contact', it: 'Contatti', en: 'Contact', pt: 'Contato' },
     mail: { href: 'mailto:' + EMAIL, it: 'Scrivi a Bruno', en: 'Email Bruno', pt: 'Escrever para o Bruno' }
@@ -371,6 +372,10 @@
   // k: keywords (lowercase, no accents; a trailing space asks for the whole word; Italian, English and Portuguese mixed)
   // p: topic weight (specific topics beat generic ones)   c: sections cited under the answer   a: the answer, per language
   const KB = [
+    { k: ['who decides what the code', 'quando il codice si scrive', 'quando o codigo se escreve', 'libro tecnico', 'livro tecnico', 'software book', 'libro in inglese', 'livro em ingles', 'english edition', 'book on ai', 'book about ai', 'book about software', 'libro sull ia', 'livro sobre ia'], p: 3, c: ['book'],
+      a: { it: '«Who Decides What the Code Should Do?» è l’edizione inglese di «Quando il codice si scrive da solo». Nella pagina del libro puoi provare la revisione del codice del capitolo 6 e scaricare una scheda da usare con il team.',
+           en: 'In “Who Decides What the Code Should Do?” Bruno follows a delivery team as it decides how much freedom to give an AI agent. Try the code review from Chapter 6 on the book page and download a worksheet for your team.',
+           pt: '“Who Decides What the Code Should Do?” é a edição em inglês de “Quando o código se escreve sozinho”. Na página em inglês, você pode testar a revisão de código do capítulo 6 e baixar uma ficha para usar com a equipe.' } },
     { k: ['chi e', 'chi sei', 'who is', 'who are', 'whoami', 'presenta', 'introduce', 'about', 'bio ', 'quem e', 'sobre', 'apresent'], p: 1, c: ['experience', 'ai'],
       a: { it: 'Bruno Bottazzini è Software Architect e Technical Lead in Tinexta Infocert, e vive a Torino. Progetta piattaforme cloud-native, ha oltre quindici anni di software alle spalle tra Brasile e Italia e fa parte dell’AI Competence Center dell’azienda.',
            en: 'Bruno Bottazzini is a Software Architect and Technical Lead at Tinexta Infocert, based in Turin. He designs cloud-native platforms, has more than fifteen years of software behind him across Brazil and Italy, and is part of the company’s AI Competence Center.',
@@ -576,7 +581,7 @@
     const jump = id => ({ group: T.pGo, label: SEC[id][lang], hint: SEC[id].href, run: () => go(SEC[id].href) });
     const items = [
       { group: T.pGo, label: T.pHome, hint: '#top', run: () => go('#top') },
-      jump('ai'), jump('method'), jump('approach'), jump('experience'), jump('skills'), jump('learning'), jump('projects'), jump('opensource'), jump('contact')
+      jump('ai'), jump('method'), jump('approach'), jump('experience'), jump('skills'), jump('learning'), jump('projects'), jump('book'), jump('opensource'), jump('contact')
     ];
     if (agent) items.push({ group: T.pDo, label: T.pFocus, hint: 'bruno.agent', run: () => agent.focus() });
     if ($('#game')) items.push({ group: T.pDo, label: T.pPlay, hint: '#play', run: () => go('#play') });

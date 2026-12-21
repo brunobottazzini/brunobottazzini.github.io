@@ -33,6 +33,8 @@ Il file `.nojekyll` segnala che i file devono essere serviti come sito statico. 
 - `assets/script.js`: tutte le parti interattive, commentate blocco per blocco.
 - `assets/fonts/`: Manrope, JetBrains Mono e Instrument Serif Italic in formato woff2, con licenza in `OFL.txt`.
 - `assets/projects/`: icone originali dei progetti personali Vinoozy, Trasloco e Tiramisù, e le copertine del libro (`libro-copertina.jpg` per l’edizione italiana, `livro-capa.jpg` per quella brasiliana).
+- `quando-il-codice-si-scrive-da-solo/` e `who-decides-what-the-code-should-do/` presentano le edizioni italiana e inglese. La demo e la scheda usano `libro.css` e `libro.js` nella cartella italiana. Aggiornare la versione dei file in entrambe le pagine quando cambiano.
+- `assets/books/who-decides-what-the-code-should-do.jpg` è la copertina dell’edizione inglese.
 - `assets/social-preview.jpg`: anteprima 1200 × 630 per LinkedIn e altri social.
 - `404.html`, `robots.txt`, `sitemap.xml`, metadati Open Graph, hreflang e JSON-LD: indicizzazione e condivisione.
 
